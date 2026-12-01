@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29",
+ "atualizado": "2026-12-01",
  "itens": [
   {
    "slug": "avila",
@@ -689,7 +689,7 @@
    "img": "p/legging-cos-reto.jpg",
    "preco": 169.9,
    "tamanhos": {
-    "P": 2,
+    "P": 1,
     "M": 4,
     "G": 3
    }
@@ -805,7 +805,7 @@
    "img": "p/top-alca-dupla.jpg",
    "preco": 129.9,
    "tamanhos": {
-    "P": 2,
+    "P": 1,
     "M": 3,
     "G": 3
    }
