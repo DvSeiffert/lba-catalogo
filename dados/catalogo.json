@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-11",
  "itens": [
   {
    "slug": "avila",
@@ -663,8 +663,7 @@
    "preco": 199.9,
    "tamanhos": {
     "P": 2,
-    "GG": 2,
-    "M": 1
+    "GG": 2
    }
   },
   {
@@ -715,8 +714,8 @@
    "img": "p/regata-lua.jpg",
    "preco": 129.9,
    "tamanhos": {
-    "M": 5,
-    "G": 1
+    "G": 1,
+    "M": 4
    }
   },
   {
